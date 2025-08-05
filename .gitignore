@@ -1,0 +1,49 @@
+# Large data files - specify file extensions or directories
+*.csv
+*.xlsx
+*.json
+*.parquet
+*.db
+*.sqlite
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.cache/
+temp/
+tmp/
+
+# Environment files with secrets
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+config/secrets.yml
+secrets.json
+
+# Output files that can be regenerated
+dist/
+build/
+output/
+results/
+*.log
+*.out
+coverage/
+test-results/
+reports/
+
+# IDE-specific files
+.vscode/
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
